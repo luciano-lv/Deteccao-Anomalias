@@ -34,16 +34,10 @@ Os dados são carregados diretamente via URL (sem necessidade de subir o arquivo
 - **GridSearchCV:** A busca em grade no XGBoost com foco em `scoring="recall"` (`cv=3`) encontrou os melhores hiperparâmetros: `{'max_depth': 5, 'n_estimators': 100}`.
 - **Explicabilidade (SHAP):** A análise de importância de atributos e os valores SHAP (`shap.plots.bar`) foram aplicados ao XGBoost sobre amostras de teste (`x_test[:100]`), permitindo visualizar quais componentes PCA e atributos mais pesaram na classificação de cada transação como fraude.
 
-## 🔄 Diferenças e Evoluções em Relação à Aula
-
-- Inclusão de blocos dedicados para testes de **undersampling** e **oversampling (SMOTE)**.
-- Uso de `scale_pos_weight=10` no XGBoost para penalizar mais os erros na classe minoritária.
-- Limitação da profundidade (`max_depth=10`) e `n_estimators=50` no Random Forest para controlar o *overfitting* e o tempo de execução.
-
 ## 🚀 Como Executar
 
 1. Clone este repositório:
-   git clone [https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git](https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git)
+   git clone [https://github.com/luciano-lv/Deteccao-Anomalias](https://github.com/luciano-lv/Deteccao-Anomalias)
 
 2. Instale as dependências:
     pip install -r requirements.txt
